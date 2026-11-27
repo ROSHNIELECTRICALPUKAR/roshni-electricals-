@@ -1,359 +1,317 @@
 <!DOCTYPE html>
 <html lang="mr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>रोशनी इलेक्ट्रिकल पुरकर | Roshni Electricals Purkar</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta property="og:title" content="रोशनी इलेक्ट्रिकल पुरकर | Roshni Electricals Purkar" />
-  <meta property="og:description" content="मधुकर पुरकर • आयटीआय रोड, उंटवाडी, नाशिक - ४२२००८ • संपर्क: 9967433261 • इमर्जन्सी इलेक्ट्रिशियन व CCTV सेवा" />
-  <meta property="og:image" content="https://roshnielectricalpukar.github.io/roshni-electricals-/card-preview.jpg" />
-  <meta property="og:url" content="https://roshnielectricalpukar.github.io/roshni-electricals-/" />
-  <meta property="og:type" content="website" />
+<title>Roshni Electricals Purkar</title>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<meta name="description" content="Roshni Electricals Purkar - Professional Electrical Services Nashik">
 
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+<meta property="og:title" content="Roshni Electricals Purkar">
+<meta property="og:description" content="Electrical Services | UPI Payment | Contact | Google Reviews">
+<meta property="og:image" content="og-image.png">
+<meta property="og:type" content="website">
 
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
-      background: #eef2f6;
-      color: #16202a;
-      padding: 14px;
-      line-height: 1.5;
-    }
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#101d32">
 
-    .card {
-      max-width: 440px;
-      margin: 0 auto;
-      background: #ffffff;
-      border-radius: 14px;
-      box-shadow: 0 8px 22px rgba(15, 23, 42, 0.12);
-      overflow: hidden;
-      border: 1px solid #dbe2ea;
-    }
-
-    .header {
-      background: linear-gradient(135deg, #0b4a82, #1565c0);
-      color: #ffffff;
-      padding: 18px 16px;
-      text-align: center;
-    }
-
-    .header h1 {
-      font-size: 21px;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-
-    .header .addr {
-      font-size: 13px;
-      opacity: 0.95;
-    }
-
-    .section {
-      padding: 16px;
-      border-bottom: 1px solid #e5e7eb;
-    }
-
-    .section:last-child {
-      border-bottom: none;
-    }
-
-    .btn-row {
-      display: flex;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-
-    .btn-call {
-      flex: 1.25;
-      background: #1b7e3c;
-      color: #ffffff;
-      text-decoration: none;
-      border-radius: 8px;
-      padding: 10px 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      font-weight: 600;
-    }
-
-    .btn-call .call-texts {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      line-height: 1.2;
-    }
-
-    .btn-call .label {
-      font-size: 14px;
-    }
-
-    .btn-call .num {
-      font-size: 11px;
-      opacity: 0.92;
-    }
-
-    .btn-email {
-      flex: 1;
-      background: #d32f2f;
-      color: #ffffff;
-      text-decoration: none;
-      border-radius: 8px;
-      padding: 10px 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      font-size: 14px;
-      font-weight: 600;
-    }
-
-    .section-title {
-      font-size: 16px;
-      font-weight: 700;
-      color: #111827;
-      margin-bottom: 8px;
-    }
-
-    .services-list {
-      list-style: disc;
-      padding-left: 20px;
-    }
-
-    .services-list li {
-      font-size: 13.5px;
-      color: #1f2937;
-      padding: 3px 0;
-    }
-
-    .note-box {
-      margin-top: 10px;
-      padding: 8px 10px;
-      background: #fff8e7;
-      border-left: 3px solid #d97706;
-      border-radius: 6px;
-      font-size: 12.5px;
-      color: #5c3c00;
-    }
-
-    .upi-box {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      background: #f1f5f9;
-      border: 1px solid #cbd5e1;
-      border-radius: 8px;
-      padding: 6px 6px 6px 12px;
-      margin-top: 8px;
-    }
-
-    .upi-text {
-      font-size: 13px;
-      font-weight: 600;
-      color: #0f172a;
-      word-break: break-all;
-    }
-
-    .copy-btn {
-      background: #1565c0;
-      color: #ffffff;
-      border: none;
-      border-radius: 6px;
-      padding: 8px 12px;
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-
-    .qr-wrap {
-      margin-top: 12px;
-      border: 1.5px solid #1e40af;
-      border-radius: 10px;
-      padding: 12px;
-      text-align: center;
-      background: #f8fafc;
-    }
-
-    .qr-title {
-      font-size: 13.5px;
-      font-weight: 700;
-      color: #111827;
-      margin-bottom: 10px;
-    }
-
-    #qrcode-box {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 168px;
-    }
-
-    #qrcode-box img,
-    #qrcode-box canvas {
-      padding: 6px;
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-radius: 8px;
-    }
-
-    .qr-sub {
-      font-size: 11.5px;
-      color: #475569;
-      margin-top: 8px;
-    }
-
-    .review-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 12px 16px;
-      background: #ffffff;
-    }
-
-    .stars {
-      color: #f59e0b;
-      font-size: 20px;
-      letter-spacing: 2px;
-    }
-
-    .review-btn {
-      text-decoration: none;
-      color: #111827;
-      border: 1px solid #6b7280;
-      border-radius: 8px;
-      padding: 6px 10px;
-      font-size: 12px;
-      font-weight: 600;
-      text-align: center;
-      line-height: 1.25;
-      background: #f9fafb;
-    }
-  </style>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+font-family:Arial,sans-serif;
+background:#edf1f7;
+color:#172033;
+}
+.container{
+max-width:480px;
+margin:auto;
+background:white;
+min-height:100vh;
+}
+.header{
+background:#101d32;
+color:white;
+text-align:center;
+padding:30px 15px;
+}
+.logo{
+width:85px;height:85px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:12px;
+}
+.header h1{color:#ffc928;font-size:25px}
+.header p{margin-top:8px}
+.tag{
+color:#ffc928;
+font-size:13px;
+margin-top:10px;
+}
+.hero{
+background:linear-gradient(135deg,#101d32,#28547b);
+color:white;
+padding:30px 20px;
+text-align:center;
+}
+.hero h2{font-size:24px;margin-bottom:12px}
+.hero p{line-height:1.7}
+.section{padding:22px 18px}
+.section h2{
+text-align:center;
+margin-bottom:18px;
+color:#142c49;
+}
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;
+}
+.btn{
+display:flex;
+align-items:center;
+justify-content:center;
+text-decoration:none;
+text-align:center;
+padding:15px 10px;
+border-radius:10px;
+font-weight:bold;
+background:#f1f5f9;
+color:#142c49;
+border:1px solid #e0e6ee;
+}
+.green{background:#138b4b;color:white}
+.blue{background:#1658a8;color:white}
+.yellow{background:#ffc928;color:#101d32}
+.dark{background:#101d32;color:white}
+.card{
+background:#f7f9fc;
+padding:20px;
+border-radius:12px;
+margin-bottom:12px;
+text-align:center;
+}
+.payment{
+background:#101d32;
+color:white;
+padding:22px;
+border-radius:14px;
+text-align:center;
+}
+.payment h2{color:#ffc928}
+.upi{
+font-size:17px;
+font-weight:bold;
+margin:15px 0;
+overflow-wrap:anywhere;
+}
+.qr{
+width:180px;
+height:180px;
+background:white;
+margin:15px auto;
+padding:8px;
+}
+.qr img{width:100%;height:100%}
+footer{
+background:#101d32;
+color:white;
+text-align:center;
+padding:20px;
+font-size:13px;
+}
+input,textarea{
+width:100%;
+padding:12px;
+border:1px solid #ccd5e0;
+border-radius:8px;
+margin:8px 0;
+font:inherit;
+}
+button{cursor:pointer;border:0}
+</style>
 </head>
+
 <body>
-  <div class="card">
-    <div class="header">
-      <h1>रोशनी इलेक्ट्रिकल पुरकर</h1>
-      <div class="addr">आयटीआय रोड, उंटवाडी, नाशिक - ४२२००८</div>
-    </div>
+<div class="container">
 
-    <div class="section">
-      <div class="btn-row">
-        <a class="btn-call" href="tel:9967433261">
-          <span>📞</span>
-          <span class="call-texts">
-            <span class="label">Call Now</span>
-            <span class="num">9967433261</span>
-          </span>
-        </a>
-        <a class="btn-email" href="mailto:YOUR_EMAIL@gmail.com">
-          <span>✉️</span>
-          <span>Email</span>
-        </a>
-      </div>
+<header class="header">
+<img src="logo.png" class="logo"
+alt="Roshni Electricals Logo">
+<h1>ROSHNI ELECTRICALS</h1>
+<h2>PURKAR</h2>
+<p>मधुकर पुरकर</p>
+<div class="tag">
+Licensed Wireman Permit Holder • 2003
+</div>
+</header>
 
-      <div class="section-title">आमच्या सेवा (Our Services)</div>
-      <ul class="services-list">
-        <li>इमर्जन्सी इलेक्ट्रिशियन सर्व्हिस</li>
-        <li>CCTV कॅमेरा इन्स्टॉलेशन व दुरुस्ती</li>
-        <li>घरगुती व व्यावसायिक इलेक्ट्रिकल वायरिंग आणि इन्स्टॉलेशन</li>
-        <li>इलेक्ट्रिकल मेंटेनन्स व देखभाल कामे</li>
-        <li>फॅन, लाईट, झुंबर व स्विच बोर्ड फिटिंग</li>
-        <li>शॉर्ट सर्किट व इलेक्ट्रिकल फॉल्ट दुरुस्ती</li>
-        <li>इन्व्हर्टर आणि बॅटरी इन्स्टॉलेशन</li>
-        <li>अर्थिंग आणि इलेक्ट्रिकल सेफ्टी</li>
-        <li>इलेक्ट्रिकल पॅनल बोर्ड कामे</li>
-      </ul>
-      <div class="note-box">
-        <strong>सूचना:</strong> आमच्याकडे पाण्याचा पंप मोटर रिपेरिंग केले जात नाही.
-      </div>
-    </div>
+<div class="hero">
+<h2>विश्वासार्ह इलेक्ट्रिकल सेवा</h2>
+<p>
+घरगुती व व्यावसायिक वायरिंग,
+फिटिंग, रिपेअरिंग आणि इलेक्ट्रिकल कामे.
+</p>
+</div>
 
-    <div class="section">
-      <div class="section-title">UPI पेमेंट (UPI Payments)</div>
-      <div class="upi-box">
-        <span id="upi-id-val" class="upi-text">UPI ID: 9967433261@kotakbank</span>
-        <button type="button" class="copy-btn" onclick="copyUpi(this)">कॉपी करा</button>
-      </div>
+<section class="section">
+<h2>Contact Us</h2>
+<div class="grid">
 
-      <div class="qr-wrap">
-        <div class="qr-title">स्कॅन करून पेमेंट करा (Scan to Pay)</div>
-        <div id="qrcode-box"></div>
-        <div class="qr-sub">कोणत्याही UPI ॲपने स्कॅन करा • 9967433261@kotakbank</div>
-      </div>
-    </div>
+<a class="btn green"
+href="tel:+919967433261">📞 CALL NOW</a>
 
-    <div class="review-bar">
-      <div class="stars">★★★★★</div>
-      <a class="review-btn" href="https://search.google.com/local/writereview?placeid=YOUR_PLACE_ID" target="_blank" rel="noopener noreferrer">
-        गुगल रिव्ह्यू द्या<br />(Give Google Review)
-      </a>
-    </div>
-  </div>
+<a class="btn green"
+href="https://wa.me/919967433261?text=Namaskar%2C%20Roshni%20Electricals%20Purkar">
+💬 WHATSAPP</a>
 
-  <script>
-    (function renderUpiQr() {
-      const box = document.getElementById("qrcode-box");
-      if (!box) return;
-      const upiUrl = "upi://pay?pa=9967433261@kotakbank&pn=Roshni%20Electricals%20Purkar&cu=INR";
-      if (typeof QRCode !== "undefined") {
-        box.innerHTML = "";
-        new QRCode(box, {
-          text: upiUrl,
-          width: 156,
-          height: 156,
-          colorDark: "#0f172a",
-          colorLight: "#ffffff",
-          correctLevel: QRCode.CorrectLevel.M
-        });
-      } else {
-        box.innerHTML = '<div style="font-size:12.5px;color:#334155;">UPI ID: <strong>9967433261@kotakbank</strong> कॉपी करून पेमेंट करा.</div>';
-      }
-    })();
+<a class="btn blue"
+href="mailto:madhukarpurkar@gmail.com">
+✉ EMAIL</a>
 
-    function copyUpi(btn) {
-      const raw = document.getElementById("upi-id-val").textContent.trim();
-      const upiOnly = raw.replace(/^UPI ID:\s*/i, "").trim();
-      const oldText = btn.textContent;
+<a class="btn dark"
+href="https://connectitapp.in/roshni-electricals-purkar">
+🌐 WEBSITE</a>
 
-      const done = () => {
-        btn.textContent = "कॉपी झाले!";
-        btn.style.background = "#1b7e3c";
-        setTimeout(() => {
-          btn.textContent = oldText;
-          btn.style.background = "#1565c0";
-        }, 1500);
-      };
+</div>
+</section>
 
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(upiOnly).then(done).catch(() => fallbackCopy(upiOnly, done));
-      } else {
-        fallbackCopy(upiOnly, done);
-      }
-    }
+<section class="section">
+<h2>Our Services</h2>
+<div class="card">⚡ Electrical Wiring</div>
+<div class="card">💡 Fan & Light Fitting</div>
+<div class="card">🔧 Electrical Repairing</div>
+<div class="card">🔌 Inverter Installation</div>
+<div class="card">⚙ Panel Board Work</div>
+<div class="card">🛡 Earthing & Safety</div>
+</section>
 
-    function fallbackCopy(text, onDone) {
-      const ta = document.createElement("textarea");
-      ta.value = text;
-      ta.style.position = "fixed";
-      ta.style.opacity = "0";
-      document.body.appendChild(ta);
-      ta.select();
-      document.execCommand("copy");
-      document.body.removeChild(ta);
-      onDone();
-    }
-  </script>
+<section class="section">
+<div class="payment">
+<h2>💳 ONLINE PAYMENT</h2>
+<p>PhonePe / Google Pay / Any UPI App</p>
+
+<div class="upi">
+9967433261@kotakbank
+</div>
+
+<a class="btn yellow"
+href="upi://pay?pa=9967433261@kotakbank&pn=Roshni%20Electricals%20Purkar&cu=INR">
+PAY NOW</a>
+
+<div class="qr">
+<img id="upiQR" alt="UPI QR Code">
+</div>
+
+<p>Scan QR Code to Pay</p>
+</div>
+</section>
+
+<section class="section">
+<h2>⭐ Google Reviews</h2>
+<div class="card">
+<p>आपला अनुभव आम्हाला सांगा!</p>
+<p>★★★★★</p>
+<br>
+<a class="btn yellow"
+href="https://g.page/r/CU7g9WH2rXv_EBM/review"
+target="_blank">
+WRITE A GOOGLE REVIEW
+</a>
+</div>
+</section>
+
+<section class="section">
+<h2>Customer Feedback</h2>
+
+<input id="customerName"
+placeholder="तुमचे नाव">
+
+<textarea id="feedback"
+placeholder="आमच्या सेवेबद्दल तुमचा खरा अनुभव लिहा..."></textarea>
+
+<button class="btn green"
+style="width:100%"
+onclick="sendFeedback()">
+SEND FEEDBACK ON WHATSAPP
+</button>
+</section>
+
+<section class="section">
+<h2>📲 Install Digital Card</h2>
+<button id="installBtn"
+class="btn dark"
+style="width:100%;display:none">
+INSTALL APP
+</button>
+<p style="text-align:center;margin-top:12px;font-size:13px">
+मोबाईलमध्ये कार्ड ॲपसारखे सेव्ह करा.
+</p>
+</section>
+
+<footer>
+<h3>ROSHNI ELECTRICALS PURKAR</h3>
+<p>Quality • Safety • Trust</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+</div>
+
+<script>
+// Generate UPI QR Code
+const upi =
+"upi://pay?pa=9967433261@kotakbank&pn=Roshni%20Electricals%20Purkar&cu=INR";
+
+document.getElementById("upiQR").src =
+"https://api.qrserver.com/v1/create-qr-code/?size=200x200&data="
++ encodeURIComponent(upi);
+
+// Send customer feedback
+function sendFeedback(){
+const name =
+document.getElementById("customerName").value;
+const feedback =
+document.getElementById("feedback").value;
+
+if(!feedback.trim()){
+alert("कृपया Feedback लिहा.");
+return;
+}
+
+const msg =
+"नमस्कार Roshni Electricals Purkar,%0A"+
+"नाव: "+encodeURIComponent(name)+"%0A"+
+"Feedback: "+encodeURIComponent(feedback);
+
+window.open(
+"https://wa.me/919967433261?text="+msg,
+"_blank"
+);
+}
+
+// PWA Install
+let deferredPrompt;
+
+window.addEventListener("beforeinstallprompt",(e)=>{
+e.preventDefault();
+deferredPrompt=e;
+document.getElementById("installBtn").style.display="flex";
+});
+
+document.getElementById("installBtn")
+.addEventListener("click",async()=>{
+if(!deferredPrompt)return;
+deferredPrompt.prompt();
+await deferredPrompt.userChoice;
+deferredPrompt=null;
+});
+
+if("serviceWorker" in navigator){
+window.addEventListener("load",()=>{
+navigator.serviceWorker.register("sw.js");
+});
+}
+</script>
+
 </body>
 </html>
