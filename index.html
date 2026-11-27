@@ -1,580 +1,310 @@
 <!DOCTYPE html>
 <html lang="mr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>रोशनी इलेक्ट्रिकल पुरकर</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>रोशनी इलेक्ट्रिकल पुरकर | Roshni Electricals Purkar</title>
 
-<style>
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  font-family: system-ui, sans-serif;
-}
+  <meta property="og:title" content="रोशनी इलेक्ट्रिकल पुरकर | Roshni Electricals Purkar" />
+  <meta property="og:description" content="मधुकर पुरकर • आयटीआय रोड, उंटवाडी, नाशिक - ४२२००८ • संपर्क: 9967433261 • इमर्जन्सी इलेक्ट्रिशियन व CCTV सेवा" />
+  <meta property="og:image" content="https://roshnielectricalpukar.github.io/roshni-electricals-/card-preview.jpg" />
+  <meta property="og:url" content="https://roshnielectricalpukar.github.io/roshni-electricals-/" />
+  <meta property="og:type" content="website" />
 
-body {
-  background: #f3f4f6;
-  color: #1f2937;
-  padding: 5px;
-}
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-.card {
-  max-width: 700px;
-  margin: auto;
-  background: white;
-  border-radius: 22px;
-  overflow: hidden;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.10);
-}
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+      background: #eef2f6;
+      color: #16202a;
+      padding: 14px;
+      line-height: 1.5;
+    }
 
-.header {
-  background: linear-gradient(120deg,#23458f,#101b39);
-  color: white;
-  text-align: center;
-  padding: 28px 12px 35px;
-  border-radius: 22px 22px 0 0;
-}
+    .card {
+      max-width: 440px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 14px;
+      box-shadow: 0 8px 22px rgba(15, 23, 42, 0.12);
+      overflow: hidden;
+      border: 1px solid #dbe2ea;
+    }
 
-.header h1 {
-  font-size: 30px;
-  margin-bottom: 5px;
-}
+    .header {
+      background: linear-gradient(135deg, #0b4a82, #1565c0);
+      color: #ffffff;
+      padding: 18px 16px;
+      text-align: center;
+    }
 
-.header p {
-  font-size: 19px;
-  margin: 5px 0;
-}
+    .header h1 {
+      font-size: 21px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
 
-.badge {
-  display: inline-block;
-  background: #f5a400;
-  color: #111;
-  padding: 6px 16px;
-  border-radius: 30px;
-  font-weight: bold;
-  margin-top: 12px;
-  font-size: 17px;
-}
+    .header .addr {
+      font-size: 13px;
+      opacity: 0.95;
+    }
 
-.actions {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 12px;
-  padding: 20px 24px;
-  background: #fafafa;
-}
+    .section {
+      padding: 16px;
+      border-bottom: 1px solid #e5e7eb;
+    }
 
-.btn {
-  display: block;
-  text-align: center;
-  padding: 15px 5px;
-  color: white;
-  text-decoration: none;
-  font-weight: bold;
-  font-size: 18px;
-  border-radius: 15px;
-}
+    .section:last-child {
+      border-bottom: none;
+    }
 
-.call { background: #2864e8; }
-.wa { background: #159f4c; }
-.mail { background: #475569; }
+    .btn-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
 
-.section {
-  padding: 25px 28px;
-}
+    .btn-call {
+      flex: 1.25;
+      background: #1b7e3c;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 8px;
+      padding: 10px 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-weight: 600;
+    }
 
-.section h2 {
-  color: #24447e;
-  font-size: 23px;
-  margin-bottom: 14px;
-}
+    .btn-call .call-texts {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      line-height: 1.2;
+    }
 
-.services {
-  padding-left: 25px;
-}
+    .btn-call .label {
+      font-size: 14px;
+    }
 
-.services li {
-  font-size: 19px;
-  line-height: 1.9;
-  margin-bottom: 3px;
-}
+    .btn-call .num {
+      font-size: 11px;
+      opacity: 0.92;
+    }
 
-.pay-box {
-  background: #fffbea;
-  border: 1px solid #e9df75;
-  border-radius: 15px;
-  padding: 17px;
-}
+    .btn-email {
+      flex: 1;
+      background: #d32f2f;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 8px;
+      padding: 10px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 600;
+    }
 
-.pay-box p {
-  font-size: 18px;
-  line-height: 1.6;
-}
+    .section-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 8px;
+    }
 
-.pay-note {
-  color: #555;
-  font-size: 16px !important;
-}
+    .services-list {
+      list-style: disc;
+      padding-left: 20px;
+    }
 
-.pay-actions {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  gap: 12px;
-  margin-top: 15px;
-}
+    .services-list li {
+      font-size: 13.5px;
+      color: #1f2937;
+      padding: 3px 0;
+    }
 
-.pay-btn {
-  border: none;
-  padding: 14px 8px;
-  border-radius: 12px;
-  text-align: center;
-  text-decoration: none;
-  color: white;
-  font-size: 16px;
-  font-weight: bold;
-  cursor: pointer;
-}
+    .upi-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 6px 6px 6px 12px;
+      margin-top: 8px;
+    }
 
-.phonepe { background: #6424a1; }
-.copy-num { background: #203f85; }
+    .upi-text {
+      font-size: 13px;
+      font-weight: 600;
+      color: #0f172a;
+      word-break: break-all;
+    }
 
-.review-sub {
-  font-size: 18px;
-  color: #555;
-  margin-bottom: 15px;
-}
+    .copy-btn {
+      background: #1565c0;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
 
-.field-label {
-  display: block;
-  font-size: 18px;
-  font-weight: bold;
-  margin: 15px 0 9px;
-}
+    .qr-wrap {
+      margin-top: 12px;
+      border: 1.5px solid #1e40af;
+      border-radius: 10px;
+      padding: 10px 12px 12px;
+    }
 
-.lang-tabs {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-}
+    .qr-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 8px;
+    }
 
-.lang-btn {
-  padding: 14px;
-  border-radius: 12px;
-  border: 1px solid #203f85;
-  background: white;
-  color: #203f85;
-  font-size: 17px;
-  font-weight: bold;
-  cursor: pointer;
-}
+    .qr-wrap img {
+      display: block;
+      width: 120px;
+      height: 120px;
+      object-fit: contain;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+    }
 
-.lang-btn.active {
-  background: #203f85;
-  color: white;
-}
+    .review-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 16px;
+      background: #ffffff;
+    }
 
-.input-box {
-  width: 100%;
-  padding: 13px;
-  border: 1px solid #ccc;
-  border-radius: 12px;
-  font-size: 17px;
-  background: white;
-  color: #222;
-}
+    .stars {
+      color: #f59e0b;
+      font-size: 20px;
+      letter-spacing: 2px;
+    }
 
-.chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 9px;
-}
-
-.chip {
-  background: #eff5ff;
-  border: 1px solid #203f85;
-  color: #203f85;
-  padding: 9px 13px;
-  border-radius: 30px;
-  font-size: 15px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.chip.active {
-  background: #203f85;
-  color: white;
-}
-
-.review-actions {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
-  margin-top: 13px;
-}
-
-.rev-btn {
-  padding: 13px 7px;
-  border: none;
-  border-radius: 10px;
-  color: white;
-  text-decoration: none;
-  text-align: center;
-  font-weight: bold;
-  font-size: 15px;
-  cursor: pointer;
-}
-
-.copy-btn { background: #105c55; }
-.google-btn { background: #2864dc; }
-
-.copy-status,
-.pay-status {
-  color: green;
-  margin-top: 8px;
-  font-size: 14px;
-}
-
-.other-link {
-  display: block;
-  text-align: center;
-  padding: 13px;
-  background: #d8efff;
-  color: #173c78;
-  text-decoration: none;
-  border-radius: 10px;
-  font-weight: bold;
-  font-size: 17px;
-}
-
-@media(max-width:480px) {
-  .header h1 { font-size: 27px; }
-  .header p { font-size: 17px; }
-  .section { padding: 22px 15px; }
-  .services li { font-size: 17px; }
-  .section h2 { font-size: 21px; }
-  .actions { gap: 8px; padding: 16px 12px; }
-  .btn { font-size: 15px; padding: 13px 3px; }
-  .pay-actions { gap: 8px; }
-  .pay-btn { font-size: 14px; }
-}
-</style>
+    .review-btn {
+      text-decoration: none;
+      color: #111827;
+      border: 1px solid #6b7280;
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      text-align: center;
+      line-height: 1.25;
+      background: #f9fafb;
+    }
+  </style>
 </head>
-
 <body>
+  <div class="card">
+    <div class="header">
+      <h1>रोशनी इलेक्ट्रिकल पुरकर</h1>
+      <div class="addr">आयटीआय रोड, उंटवाडी, नाशिक - ४२२००८</div>
+    </div>
 
-<div class="card">
-
-  <header class="header">
-    <h1>रोशनी इलेक्ट्रिकल पुरकर</h1>
-    <p>प्रोप्रायटर: श्री. मधुकर पुरकर</p>
-    <p>आयटीआय रोड, उंटवाडी, नाशिक - ४२२००८</p>
-    <div class="badge">तारतंत्री परवानाधारक (२००३)</div>
-  </header>
-
-  <div class="actions">
-    <a class="btn call" href="tel:+919967433261">कॉल करा</a>
-    <a class="btn wa" href="https://wa.me/919967433261" target="_blank" rel="noopener">WhatsApp</a>
-    <a class="btn mail" href="mailto:madhukarpurkar@gmail.com">ईमेल</a>
-  </div>
-
-  <section class="section">
-    <h2>आमच्या सेवा</h2>
-
-    <ul class="services">
-      <li><strong>इमर्जन्सी इलेक्ट्रिशियन सर्व्हिस (तात्काळ दुरुस्ती सेवा)</strong></li>
-      <li><strong>CCTV कॅमेरा इन्स्टॉलेशन व मेंटेनन्स</strong></li>
-      <li>घरगुती व व्यावसायिक इलेक्ट्रिकल वायरिंग आणि इन्स्टॉलेशन</li>
-      <li>इलेक्ट्रिकल मेंटेनन्स व देखभाल कामे</li>
-      <li>फॅन, लाईट, झुंबर व स्विच बोर्ड फिटिंग</li>
-      <li>शॉर्ट सर्किट व इलेक्ट्रिकल फॉल्ट दुरुस्ती</li>
-      <li>इन्व्हर्टर आणि बॅटरी इन्स्टॉलेशन</li>
-      <li>अर्थिंग आणि इलेक्ट्रिकल सेफ्टी</li>
-      <li>इलेक्ट्रिकल पॅनल बोर्ड कामे</li>
-    </ul>
-  </section>
-
-  <section class="section">
-    <h2>पेमेंट माहिती / PhonePe Payment</h2>
-
-    <div class="pay-box">
-
-      <p>
-        <strong>PhonePe / Google Pay नंबर:</strong>
-        +91-9967433261
-      </p>
-
-      <p class="pay-note">
-        प्राप्तकर्ता: रोशनी इलेक्ट्रिकल पुरकर (श्री. मधुकर पुरकर)
-      </p>
-
-      <div class="pay-actions">
-
-        <a class="pay-btn phonepe"
-           href="upi://pay?pa=9967433261@ybl&pn=Roshni%20Electricals%20Purkar&cu=INR">
-          PhonePe वरून पेमेंट करा
+    <div class="section">
+      <div class="btn-row">
+        <a class="btn-call" href="tel:9967433261">
+          <span>📞</span>
+          <span class="call-texts">
+            <span class="label">Call Now</span>
+            <span class="num">9967433261</span>
+          </span>
         </a>
-
-        <button class="pay-btn copy-num" onclick="copyPhone()">
-          नंबर कॉपी करा
-        </button>
-
+        <a class="btn-email" href="mailto:YOUR_EMAIL@gmail.com">
+          <span>✉️</span>
+          <span>Email</span>
+        </a>
       </div>
 
-      <p id="pay-status" class="pay-status"></p>
-
-    </div>
-  </section>
-
-  <section class="section">
-
-    <h2>ग्राहक रिव्ह्यू व फीडबॅक / Customer Review</h2>
-
-    <p class="review-sub" id="review-sub">
-      तुमची भाषा आणि कामाचा अनुभव निवडा:
-    </p>
-
-    <label class="field-label" id="lbl-lang">१. भाषा निवडा:</label>
-
-    <div class="lang-tabs">
-      <button class="lang-btn active" data-lang="mr">मराठी</button>
-      <button class="lang-btn" data-lang="en">English</button>
+      <div class="section-title">आमच्या सेवा (Our Services)</div>
+      <ul class="services-list">
+        <li>इमर्जन्सी इलेक्ट्रिशियन सर्व्हिस</li>
+        <li>CCTV कॅमेरा इन्स्टॉलेशन व दुरुस्ती</li>
+        <li>घरगुती व व्यावसायिक इलेक्ट्रिकल वायरिंग आणि इन्स्टॉलेशन</li>
+        <li>इलेक्ट्रिकल मेंटेनन्स व देखभाल कामे</li>
+        <li>फॅन, लाईट, झुंबर व स्विच बोर्ड फिटिंग</li>
+        <li>शॉर्ट सर्किट व इलेक्ट्रिकल फॉल्ट दुरुस्ती</li>
+        <li>इन्व्हर्टर आणि बॅटरी इन्स्टॉलेशन</li>
+        <li>अर्थिंग आणि इलेक्ट्रिकल सेफ्टी</li>
+        <li>इलेक्ट्रिकल पॅनल बोर्ड कामे</li>
+      </ul>
     </div>
 
-    <label class="field-label" id="lbl-service">
-      २. कोणते काम केले गेले?
-    </label>
+    <div class="section">
+      <div class="section-title">UPI पेमेंट (UPI Payments)</div>
+      <div class="upi-box">
+        <span id="upi-id-val" class="upi-text">UPI ID: 9967433261@kotakbank</span>
+        <button type="button" class="copy-btn" onclick="copyUpi(this)">कॉपी करा</button>
+      </div>
 
-    <select id="service-select" class="input-box"></select>
+      <div class="qr-wrap">
+        <div class="qr-title">स्कॅन करून पेमेंट करा (Scan to Pay)</div>
+        <img src="qr-code.png" alt="UPI QR Code" />
+      </div>
+    </div>
 
-    <label class="field-label" id="lbl-chips">
-      ३. कामाचा दर्जा निवडा:
-    </label>
-
-    <div class="chips" id="highlight-chips"></div>
-
-    <label class="field-label" id="lbl-preview">
-      ४. तयार रिव्ह्यू (कॉपी करून Google वर पेस्ट करा):
-    </label>
-
-    <textarea id="review-text" class="input-box" rows="4"></textarea>
-
-    <div class="review-actions">
-
-      <button id="copy-review-btn" class="rev-btn copy-btn">
-        रिव्ह्यू कॉपी करा
-      </button>
-
-      <a href="https://g.page/r/CU7g9WH2rXv_EBM/review"
-         target="_blank"
-         rel="noopener"
-         id="google-post-btn"
-         class="rev-btn google-btn">
-        Google वर पोस्ट करा
+    <div class="review-bar">
+      <div class="stars">★★★★★</div>
+      <a class="review-btn" href="https://search.google.com/local/writereview?placeid=YOUR_PLACE_ID" target="_blank" rel="noopener noreferrer">
+        गुगल रिव्ह्यू द्या<br />(Give Google Review)
       </a>
-
     </div>
+  </div>
 
-    <p id="copy-status" class="copy-status"></p>
+  <script>
+    function copyUpi(btn) {
+      const raw = document.getElementById("upi-id-val").textContent.trim();
+      const upiOnly = raw.replace(/^UPI ID:\s*/i, "").trim();
+      const oldText = btn.textContent;
 
-  </section>
+      const done = () => {
+        btn.textContent = "कॉपी झाले!";
+        btn.style.background = "#1b7e3c";
+        setTimeout(() => {
+          btn.textContent = oldText;
+          btn.style.background = "#1565c0";
+        }, 1500);
+      };
 
-  <section class="section">
-    <h2>इतर दुवे</h2>
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(upiOnly).then(done).catch(() => fallbackCopy(upiOnly, done));
+      } else {
+        fallbackCopy(upiOnly, done);
+      }
+    }
 
-    <a class="other-link"
-       href="https://sites.google.com/view/roshni-electrical-purkar/home"
-       target="_blank"
-       rel="noopener">
-      अधिकृत Google Site पहा
-    </a>
-  </section>
-
-</div>
-
-<script>
-
-async function copyText(text) {
-  try {
-    await navigator.clipboard.writeText(text);
-  } catch(e) {
-    const temp = document.createElement("textarea");
-    temp.value = text;
-    document.body.appendChild(temp);
-    temp.select();
-    document.execCommand("copy");
-    temp.remove();
-  }
-}
-
-async function copyPhone() {
-  await copyText("9967433261");
-  document.getElementById("pay-status").textContent =
-    "नंबर 9967433261 कॉपी झाला!";
-}
-
-const data = {
-
-mr: {
-  sub: "तुमची भाषा आणि कामाचा अनुभव निवडा:",
-  lblLang: "१. भाषा निवडा:",
-  lblService: "२. कोणते काम केले गेले?",
-  lblChips: "३. कामाचा दर्जा निवडा:",
-  lblPreview: "४. तयार रिव्ह्यू (कॉपी करून Google वर पेस्ट करा):",
-  copyBtn: "रिव्ह्यू कॉपी करा",
-  googleBtn: "Google वर पोस्ट करा",
-
-  services: [
-    "इमर्जन्सी इलेक्ट्रिशियन सर्व्हिस",
-    "CCTV कॅमेरा इन्स्टॉलेशन व मेंटेनन्स",
-    "घरगुती व व्यावसायिक वायरिंग आणि इन्स्टॉलेशन",
-    "इलेक्ट्रिकल मेंटेनन्स व देखभाल",
-    "फॅन, लाईट, झुंबर व स्विच बोर्ड फिटिंग",
-    "शॉर्ट सर्किट व इलेक्ट्रिकल फॉल्ट दुरुस्ती",
-    "इन्व्हर्टर आणि बॅटरी इन्स्टॉलेशन",
-    "अर्थिंग आणि इलेक्ट्रिकल सेफ्टी",
-    "इलेक्ट्रिकल पॅनल बोर्ड काम"
-  ],
-
-  chips: [
-    {label:"दर्जेदार व चांगली क्वालिटी",val:"दर्जेदार आणि चांगल्या क्वालिटीचे काम"},
-    {label:"प्रोफेशनल व सुरक्षित",val:"प्रोफेशनल व सुरक्षित काम"},
-    {label:"वेळेत व तत्पर सेवा",val:"वेळेत आणि तत्पर सेवा"},
-    {label:"योग्य दर",val:"योग्य आणि पारदर्शक दर"},
-    {label:"पक्की दुरुस्ती",val:"अचूक फॉल्ट शोधून पक्की दुरुस्ती"},
-    {label:"नीटनेटके काम",val:"नीटनेटके आणि स्वच्छ काम"},
-    {label:"विश्वासार्ह सेवा",val:"अत्यंत विश्वासार्ह सेवा"},
-    {label:"तात्काळ प्रतिसाद",val:"तात्काळ प्रतिसाद आणि मदत"}
-  ],
-
-  template: (srv,hi) =>
-    `रोशनी इलेक्ट्रिकल पुरकर कडून ${srv} करून घेतले. ${hi} मिळाले. श्री. मधुकर पुरकर यांचा अनुभव व सेवा अत्यंत विश्वासार्ह आहे.`
-},
-
-en: {
-  sub: "Select your language and work experience:",
-  lblLang: "1. Select Language:",
-  lblService: "2. Which service was completed?",
-  lblChips: "3. Select work quality highlights:",
-  lblPreview: "4. Ready Review (Copy & paste on Google):",
-  copyBtn: "Copy Review",
-  googleBtn: "Post on Google",
-
-  services: [
-    "Emergency Electrician Service",
-    "CCTV Camera Installation & Maintenance",
-    "Residential & Commercial Electrical Wiring and Installation",
-    "Electrical Maintenance & Servicing",
-    "Fan, Light, Chandelier & Switchboard Fitting",
-    "Short Circuit & Electrical Fault Repair",
-    "Inverter & Battery Installation",
-    "Earthing & Electrical Safety Setup",
-    "Electrical Panel Board Work"
-  ],
-
-  chips: [
-    {label:"High Quality Work",val:"high-quality and durable workmanship"},
-    {label:"Professional & Safe",val:"professional and safe electrical work"},
-    {label:"On-Time Service",val:"prompt and on-time service"},
-    {label:"Fair Pricing",val:"fair and transparent pricing"},
-    {label:"Accurate Repair",val:"accurate fault diagnosis and reliable repair"},
-    {label:"Neat Finishing",val:"neat and clean installation"},
-    {label:"Trusted Service",val:"reliable and trusted service"},
-    {label:"Quick Response",val:"quick response and support"}
-  ],
-
-  template: (srv,hi) =>
-    `Got ${srv} done by Roshni Electricals Purkar. Very satisfied with their ${hi}. Madhukar Purkar is an experienced and trustworthy licensed electrician.`
-}
-
-};
-
-let currentLang = "mr";
-
-const serviceEl = document.getElementById("service-select");
-const chipsWrap = document.getElementById("highlight-chips");
-const reviewEl = document.getElementById("review-text");
-const statusEl = document.getElementById("copy-status");
-
-function buildReviewText() {
-
-  const cfg = data[currentLang];
-  const srv = serviceEl.value;
-
-  const selected = Array.from(
-    chipsWrap.querySelectorAll(".chip.active")
-  ).map(c => c.dataset.val);
-
-  const hi = selected.length
-    ? selected.join(", ")
-    : cfg.chips[0].val;
-
-  reviewEl.value = cfg.template(srv,hi);
-}
-
-function renderLang(lang) {
-
-  currentLang = lang;
-  const cfg = data[lang];
-
-  document.getElementById("review-sub").textContent = cfg.sub;
-  document.getElementById("lbl-lang").textContent = cfg.lblLang;
-  document.getElementById("lbl-service").textContent = cfg.lblService;
-  document.getElementById("lbl-chips").textContent = cfg.lblChips;
-  document.getElementById("lbl-preview").textContent = cfg.lblPreview;
-  document.getElementById("copy-review-btn").textContent = cfg.copyBtn;
-  document.getElementById("google-post-btn").textContent = cfg.googleBtn;
-
-  statusEl.textContent = "";
-
-  serviceEl.innerHTML = cfg.services
-    .map(s => `<option value="${s}">${s}</option>`)
-    .join("");
-
-  chipsWrap.innerHTML = cfg.chips.map((c,i) =>
-    `<button type="button" class="chip ${i < 2 ? "active" : ""}" data-val="${c.val}">${c.label}</button>`
-  ).join("");
-
-  chipsWrap.querySelectorAll(".chip").forEach(chip => {
-    chip.addEventListener("click", () => {
-      chip.classList.toggle("active");
-      buildReviewText();
-    });
-  });
-
-  buildReviewText();
-}
-
-document.querySelectorAll(".lang-btn").forEach(btn => {
-  btn.addEventListener("click", () => {
-
-    document.querySelectorAll(".lang-btn").forEach(b =>
-      b.classList.remove("active")
-    );
-
-    btn.classList.add("active");
-    renderLang(btn.dataset.lang);
-
-  });
-});
-
-serviceEl.addEventListener("change",buildReviewText);
-
-document.getElementById("copy-review-btn")
-.addEventListener("click",async () => {
-
-  await copyText(reviewEl.value);
-
-  statusEl.textContent =
-    currentLang === "mr"
-    ? "रिव्ह्यू कॉपी झाला! आता Google वर पोस्ट करा."
-    : "Review copied! Now post it on Google.";
-
-});
-
-renderLang("mr");
-
-</script>
-
+    function fallbackCopy(text, onDone) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+      onDone();
+    }
+  </script>
 </body>
 </html>
